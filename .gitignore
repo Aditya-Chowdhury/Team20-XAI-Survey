@@ -1,0 +1,6 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+Team20_P0*_*_20*/
+Team20_P0*_*_20*.zip
