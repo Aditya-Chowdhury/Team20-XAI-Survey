@@ -1,0 +1,35 @@
+2026-12-29T16:29:18+00:00 Local Python CPU 3.12.16
+2026-12-29T16:29:18+00:00 ['scikit-learn==1.7.2', 'imbalanced-learn==0.14.0', 'shap==0.49.1', 'lime==0.2.0.1', 'catboost==1.2.10', 'numpy==2.3.5', 'pandas==2.2.3', 'scipy==1.17.0', 'matplotlib==3.10.8', 'numba==0.68.1']
+2026-12-29T16:29:23+00:00 https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv 6bfe5d0f379d17a0e0819b996407e3c09bf80febd4287f2ed212190dfff154af
+2026-12-29T16:29:23+00:00 Split 42 train 691 test 77 selected ['Glucose', 'Insulin', 'BMI', 'Age']
+2026-12-29T16:29:24+00:00 RandomForestClassifier 900 balanced rows 0.362 s
+2026-12-29T16:29:24+00:00 GradientBoostingClassifier 900 balanced rows 0.281 s
+2026-12-29T16:29:24+00:00 SVC 900 balanced rows 0.081 s
+2026-12-29T16:29:24+00:00 CatBoost train loss 0.6929879421657986 0.6618195258246528
+2026-12-29T16:29:24+00:00 {'seed': 42, 'RF': 0.7922077922077922, 'Accuracy': 0.8311688311688312, 'AUC': 0.8733333333333333, 'Sensitivity': 0.7407407407407407, 'Specificity': 0.88, 'Precision': 0.7692307692307693, 'F1': 0.7547169811320755}
+2026-12-29T16:29:24+00:00 Split 43 train 691 test 77 selected ['Glucose', 'SkinThickness', 'BMI', 'Age']
+2026-12-29T16:29:25+00:00 RandomForestClassifier 900 balanced rows 0.358 s
+2026-12-29T16:29:25+00:00 GradientBoostingClassifier 900 balanced rows 0.289 s
+2026-12-29T16:29:25+00:00 SVC 900 balanced rows 0.072 s
+2026-12-29T16:29:25+00:00 CatBoost train loss 0.6929543728298612 0.6593024359809028
+2026-12-29T16:29:25+00:00 {'seed': 43, 'RF': 0.7662337662337663, 'Accuracy': 0.7532467532467533, 'AUC': 0.8281481481481481, 'Sensitivity': 0.6666666666666666, 'Specificity': 0.8, 'Precision': 0.6428571428571429, 'F1': 0.6545454545454545}
+2026-12-29T16:29:25+00:00 Split 44 train 691 test 77 selected ['Glucose', 'Insulin', 'BMI', 'Age']
+2026-12-29T16:29:26+00:00 RandomForestClassifier 900 balanced rows 0.308 s
+2026-12-29T16:29:26+00:00 GradientBoostingClassifier 900 balanced rows 0.258 s
+2026-12-29T16:29:26+00:00 SVC 900 balanced rows 0.071 s
+2026-12-29T16:29:26+00:00 CatBoost train loss 0.6929886881510416 0.6616715494791666
+2026-12-29T16:29:26+00:00 {'seed': 44, 'RF': 0.7532467532467533, 'Accuracy': 0.7662337662337663, 'AUC': 0.8037037037037036, 'Sensitivity': 0.7407407407407407, 'Specificity': 0.78, 'Precision': 0.6451612903225806, 'F1': 0.6896551724137931}
+2026-12-29T16:29:26+00:00 Split 45 train 691 test 77 selected ['Pregnancies', 'Glucose', 'BMI', 'Age']
+2026-12-29T16:29:26+00:00 RandomForestClassifier 900 balanced rows 0.349 s
+2026-12-29T16:29:27+00:00 GradientBoostingClassifier 900 balanced rows 0.334 s
+2026-12-29T16:29:27+00:00 SVC 900 balanced rows 0.073 s
+2026-12-29T16:29:27+00:00 CatBoost train loss 0.6929782443576389 0.65816162109375
+2026-12-29T16:29:27+00:00 {'seed': 45, 'RF': 0.7272727272727273, 'Accuracy': 0.7532467532467533, 'AUC': 0.837037037037037, 'Sensitivity': 0.5925925925925926, 'Specificity': 0.84, 'Precision': 0.6666666666666666, 'F1': 0.6274509803921569}
+2026-12-29T16:29:27+00:00 Split 46 train 691 test 77 selected ['Pregnancies', 'Glucose', 'BMI', 'Age']
+2026-12-29T16:29:27+00:00 RandomForestClassifier 900 balanced rows 0.386 s
+2026-12-29T16:29:28+00:00 GradientBoostingClassifier 900 balanced rows 0.273 s
+2026-12-29T16:29:28+00:00 SVC 900 balanced rows 0.071 s
+2026-12-29T16:29:28+00:00 CatBoost train loss 0.6929814995659722 0.6591954210069444
+2026-12-29T16:29:28+00:00 {'seed': 46, 'RF': 0.7662337662337663, 'Accuracy': 0.7792207792207793, 'AUC': 0.8333333333333333, 'Sensitivity': 0.6666666666666666, 'Specificity': 0.84, 'Precision': 0.6923076923076923, 'F1': 0.6792452830188679}
+2026-12-29T16:29:45+00:00 LIME row 484 local R2 0.3612759734168842 approximation 0.5164364100764763 actual 0.515478585886125
+2026-12-29T16:29:46+00:00 Finished 77 evaluated predictions
