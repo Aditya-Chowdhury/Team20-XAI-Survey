@@ -1,10 +1,24 @@
-Python 3.12.16 | numpy 2.3.5 | sklearn 1.8.0 | matplotlib 3.10.8
-Tables 1 and 2 | 96 orders | 8 checks passed | fixed functions, no training
-seed 42 | train 455 | test 114 | features ['mean radius', 'mean texture', 'mean compactness', 'mean concave points'] | median [13.34, 18.9, 0.09228, 0.03334]
-Logistic | settings Pipeline(steps=[('standardscaler', StandardScaler()),
-                ('logisticregression', LogisticRegression(max_iter=1000))]) | accuracy 0.94737 | AUC 0.98479
-Forest | settings RandomForestClassifier(min_samples_leaf=3, random_state=42) | accuracy 0.92982 | AUC 0.98016
-Logistic SHAP | mean normalized AOPC 1.00000 | valid 114
-Logistic LIME | mean normalized AOPC 1.00000 | valid 114
-Forest SHAP | mean normalized AOPC 0.98949 | valid 114
-Forest LIME | mean normalized AOPC 0.99026 | valid 114
+Python 3.12.16 seed 42 numpy==2.3.5 pandas==2.2.3 scikit-learn==1.7.2 imbalanced-learn==0.14.2 shap==0.49.1 lime==0.2.0.1 catboost==1.2.10 lightgbm==4.7.0 xgboost==3.0.5 matplotlib==3.10.8
+UCTH v2 11ae1c7a9e7a0e9d049554b19caa29743c1508df83bbd9e732a51296aa62ead4 rows 213 missing cells 13
+Breast {0: 'Left', 1: 'Right'}
+Breast Quadrant {0: 'Lower inner', 1: 'Lower outer', 2: 'Upper inner', 3: 'Upper outer'}
+seed 42 train 143 test 62 counts before [81 62] after [81 81]
+Random forest fit completed
+Logistic regression fit completed
+Decision tree fit completed
+KNN fit completed
+AdaBoost fit completed
+CatBoost fit completed
+LightGBM fit completed
+XGBoost fit completed
+STACK 42 test accuracy 0.8064516129032258
+seed 43 train 143 test 62 counts before [81 62] after [81 81]
+STACK 43 test accuracy 0.8870967741935484
+seed 44 train 143 test 62 counts before [81 62] after [81 81]
+STACK 44 test accuracy 0.8387096774193549
+seed 45 train 143 test 62 counts before [81 62] after [81 81]
+STACK 45 test accuracy 0.8709677419354839
+seed 46 train 143 test 62 counts before [81 62] after [81 81]
+STACK 46 test accuracy 0.8709677419354839
+Mean absolute SHAP {'Inv-Nodes': 0.17841, 'Tumor Size (cm)': 0.10546, 'Breast Quadrant': 0.07203, 'Age': 0.05783, 'Metastasis': 0.04684, 'Breast': 0.04315, 'History': 0.03561, 'Menopause': 0.02396}
+Held-out position 1 stack 0.9910817977095717 local estimate 0.9861459077394861 weighted R2 0.4780554194936695
