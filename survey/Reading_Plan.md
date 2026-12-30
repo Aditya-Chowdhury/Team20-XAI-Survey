@@ -39,7 +39,7 @@ Aditya leads P01, Shagnik leads P02 and Promit leads P06. Each member reviews te
 | ID | Paper | Personal PDF |
 |---|---|---|
 | P03 | [A hybrid framework of statistical, machine learning, and explainable AI methods for school dropout prediction](https://doi.org/10.1371/journal.pone.0331917) | Annotate |
-| P06 | [Normalized AOPC: Fixing Misleading Faithfulness Metrics for Feature Attributions Explainability](https://doi.org/10.18653/v1/2025.acl-long.86) | Annotate |
+| P06 | [Detection of breast cancer using machine learning and explainable artificial intelligence](https://doi.org/10.1038/s41598-025-12644-w) | Annotate |
 | P09 | [Generalized Attention Flow: Feature Attribution for Transformer Models via Maximum Flow](https://doi.org/10.18653/v1/2025.acl-long.980) | Annotate |
 | P12 | [JoPA: Explaining Large Language Model’s Generation via Joint Prompt Attribution](https://doi.org/10.18653/v1/2025.acl-long.1074) | Read |
 | P15 | [FaithLM: Towards Faithful Explanations for Large Language Models](https://doi.org/10.18653/v1/2026.eacl-long.177) | Read |
