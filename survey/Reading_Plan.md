@@ -2,7 +2,7 @@
 
 Aditya Chowdhury (2022831014), Shagnik Paul (2022831004) and Promit Pallab Sarkar (2022831011)
 
-Each member leads ten papers and personally annotates three distinct PDFs. The links below open the papers. Use your own highlights and comments on the method, result and limitations. Update the tracker after reading. These assignments are proposed and do not indicate completed work.
+Aditya leads P01, Shagnik leads P02 and Promit leads P06. Each member reviews ten papers, personally annotates three and prepares to explain every experiment. The links below open the papers. Use your own highlights and comments on the method, result and limitations. Update the tracker after reading. These assignments are proposed and do not indicate completed work.
 
 ## Aditya Chowdhury
 

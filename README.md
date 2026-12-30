@@ -4,21 +4,40 @@
 
 | Member | Registration | Proposed review focus | Speaking slot |
 |---|---|---|---|
-| Aditya Chowdhury | 2022831014 | Survey, evaluation metrics and P01 | Slides 1–4, 0:00–2:20 |
-| Shagnik Paul | 2022831004 | Both reproduction results and SHAP rankings, with P02 review | Slides 5–7, 2:20–4:40 |
-| Promit Pallab Sarkar | 2022831011 | LIME fit, research gaps and conclusions | Slides 8–10, 4:40–7:00 |
+| Aditya Chowdhury | 2022831014 | P01 diabetes, taxonomy and comparison | Slides 1–4, 0:00–2:20 |
+| Shagnik Paul | 2022831004 | P02 kidney disease, SHAP and LIME | Slides 5–7, 2:20–4:40 |
+| Promit Pallab Sarkar | 2022831011 | P06 normalized AOPC, gaps and conclusions | Slides 8–10, 4:40–7:00 |
 
 [Presentation](presentation/Team20_XAI_Three_Speakers.pptx) · [Script PDF](presentation/Team20_Three_Speaker_Script.pdf) · [Editable script](presentation/Team20_Three_Speaker_Script.docx) · [Reading assignments](survey/Reading_Plan.md)
 
-Each speaker has 2 minutes 20 seconds. Slides 11–15 provide references for the three-minute Q&A. Everyone should prepare for questions on both notebooks. The reading plan applies the original three-PDF rule to each of the three students. Confirm the revised individual marking arrangement with the instructor.
+Each speaker has 2 minutes 20 seconds. Slides 11–15 provide references for the three-minute Q&A. Everyone should prepare for questions on all three notebooks. The reading plan applies the original three-PDF rule to each of the three students. Confirm the revised individual marking arrangement with the instructor.
 
-How well do explanations agree across repeated experiments? This survey covers 30 publications from 2024–2026. Two independent implementations examine global SHAP rankings and local LIME explanations for binary classifiers on public tabular datasets. The saved runs are coursework experiments, unsuitable for clinical decisions.
+How well do explanations agree across repeated experiments? This survey covers 30 publications from 2024–2026. Three studies cover prediction and explanation quality. The first two implementations examine global SHAP rankings and local LIME explanations for binary classifiers on public tabular datasets. The saved runs are coursework experiments, unsuitable for clinical decisions.
 
 [Annotated spreadsheet](survey/Team20_XAI_Survey.xlsx) · [Diabetes notebook](notebooks/Team20_P01_Diabetes.ipynb) · [Kidney notebook](notebooks/Team20_P02_Kidney.ipynb)
 
 The spreadsheet's **Papers** sheet contains bibliographic records, DOI and PDF links, proposed reading assignments and a reading tracker. **Evidence** compares methods, datasets and findings and separates discussion questions from published claims. **Colab** outlines the original experiment plan. The executed notebooks and run files document what was actually tested.
 
-## Measured results
+## P06 normalized AOPC
+
+[Promit’s notebook](notebooks/Team20_P06_Normalized_AOPC.ipynb) · [Edin et al., ACL 2025](https://doi.org/10.18653/v1/2025.acl-long.86) · [Published versus measured](runs/P06/comparison.csv) · [96 removal orders](runs/P06/orders.csv) · [Score ranges](runs/P06/ranges.png)
+
+The CPU run reproduced Tables 1 and 2. We evaluated all 24 deletion orders for each of four functions at input (1,1,1,1). Both linear explanations are exact, yet their maximum raw scores differ by 0.15. The OR and AND functions illustrate how feature interactions shift the attainable range. All eight values matched. The NLP experiments and beam search are outside this reproduction.
+
+| Model | Published maximum / minimum | Measured maximum / minimum |
+|---|---|---|
+| f1 | 0.750 / 0.500 | 0.750 / 0.500 |
+| f2 | 0.900 / 0.350 | 0.900 / 0.350 |
+| f3 | 0.600 / 0.325 | 0.600 / 0.325 |
+| f4 | 0.925 / 0.650 | 0.925 / 0.650 |
+
+**Separate team extension.** A four-feature Wisconsin breast cancer experiment used 455 training and 114 test records. Logistic regression achieved 94.74% accuracy and random forest 92.98%. We computed exact baseline SHAP and a weighted LIME variant using all 16 masks. Mean normalized AOPC for the forest was 0.98949 and 0.99026 respectively. The shared median baseline can favor aligned explanations. These are exploratory results.
+
+[Log](runs/P06/training.log) · [Predictions](runs/P06/predictions.csv) · [Attributions](runs/P06/attributions.csv) · [Plot](runs/P06/shap_lime.png)
+
+For an exact local environment, use a separate Python 3.12 virtual environment and run `python -m pip install -r runs/P06/requirements.txt jupyterlab`. Open the notebook with `jupyter lab` and run all cells. The P01 and P02 environment below uses a different scikit-learn version.
+
+## P01 and P02 measured results
 
 These values come from local CPU runs on 29 December 2026. P01 also completed in Google Colab with the same primary accuracy. P02 was executed locally. Each comparison CSV reports measured minus published in fractional units. The table below expresses accuracy and F1 differences in percentage points (pp).
 
@@ -38,11 +57,11 @@ These values come from local CPU runs on 29 December 2026. P01 also completed in
 
 ## Reproduce in Google Colab
 
-1. Download either notebook from the links above using GitHub's **Download raw file** button. Private repository access is required.
+1. Download any notebook from the links above using GitHub's **Download raw file** button.
 2. Go to [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select the downloaded file.
-3. Start a fresh Python CPU runtime. Use **Runtime → Run all**. The first cell installs missing model and explanation packages. If a restart is requested, restart and run all cells again.
-4. Both notebooks fetch public CSVs and check their SHA-256 digests before training. Internet access is required. If a digest fails, compare the source version, row order and formatting with the cited data before changing the expected digest.
-5. Confirm the final log reports 77 evaluated predictions for P01 or 400 for P02. Download the timestamped ZIP from the Files pane before disconnecting. Save the executed notebook as well. Run one experiment at a time if session capacity is limited.
+3. Start a fresh Python CPU runtime. Use **Runtime → Run all**. For P01 and P02 the setup cell installs missing model and explanation packages. If a restart is requested, restart and run all cells again.
+4. P01 and P02 fetch public CSVs and check their SHA-256 digests before training. Internet access is required. If a digest fails, compare the source version, row order and formatting with the cited data before changing the expected digest.
+5. Confirm the final log reports 77 evaluated predictions for P01 or 400 for P02. P06 runs with standard Colab packages and produces P06_evidence.zip with 96 removal orders and eight comparisons. Download the resulting ZIP from the Files pane before disconnecting. Save the executed notebook as well. Run one experiment at a time if session capacity is limited.
 
 ## Reproduce locally
 
