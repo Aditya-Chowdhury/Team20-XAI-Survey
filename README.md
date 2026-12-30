@@ -1,6 +1,16 @@
 # Explainable AI survey and reproduction studies
 
-**Team 20** — Shagnik Paul (2022831004) and Aditya Chowdhury (2022831014)
+**Team 20** at Shahjalal University of Science and Technology
+
+| Member | Registration | Proposed review focus | Speaking slot |
+|---|---|---|---|
+| Aditya Chowdhury | 2022831014 | Survey, evaluation metrics and P01 | Slides 1–4, 0:00–2:20 |
+| Shagnik Paul | 2022831004 | Both reproduction results and SHAP rankings, with P02 review | Slides 5–7, 2:20–4:40 |
+| Promit Pallab Sarkar | 2022831011 | LIME fit, research gaps and conclusions | Slides 8–10, 4:40–7:00 |
+
+[Presentation](presentation/Team20_XAI_Three_Speakers.pptx) · [Script PDF](presentation/Team20_Three_Speaker_Script.pdf) · [Editable script](presentation/Team20_Three_Speaker_Script.docx) · [Reading assignments](survey/Reading_Plan.md)
+
+Each speaker has 2 minutes 20 seconds. Slides 11–15 provide references for the three-minute Q&A. Everyone should prepare for questions on both notebooks. The reading plan applies the original three-PDF rule to each of the three students. Confirm the revised individual marking arrangement with the instructor.
 
 How well do explanations agree across repeated experiments? This survey covers 30 publications from 2024–2026. Two independent implementations examine global SHAP rankings and local LIME explanations for binary classifiers on public tabular datasets. The saved runs are coursework experiments, unsuitable for clinical decisions.
 
