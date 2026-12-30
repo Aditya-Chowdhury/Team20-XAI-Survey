@@ -1,0 +1,10 @@
+Python 3.12.16 | numpy 2.3.5 | sklearn 1.8.0 | matplotlib 3.10.8
+Tables 1 and 2 | 96 orders | 8 checks passed | fixed functions, no training
+seed 42 | train 455 | test 114 | features ['mean radius', 'mean texture', 'mean compactness', 'mean concave points'] | median [13.34, 18.9, 0.09228, 0.03334]
+Logistic | settings Pipeline(steps=[('standardscaler', StandardScaler()),
+                ('logisticregression', LogisticRegression(max_iter=1000))]) | accuracy 0.94737 | AUC 0.98479
+Forest | settings RandomForestClassifier(min_samples_leaf=3, random_state=42) | accuracy 0.92982 | AUC 0.98016
+Logistic SHAP | mean normalized AOPC 1.00000 | valid 114
+Logistic LIME | mean normalized AOPC 1.00000 | valid 114
+Forest SHAP | mean normalized AOPC 0.98949 | valid 114
+Forest LIME | mean normalized AOPC 0.99026 | valid 114
